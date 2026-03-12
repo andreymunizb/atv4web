@@ -1,0 +1,16 @@
+.lampada {
+  width: 120px;
+  height: 120px;
+  margin: 20px auto;
+  border-radius: 50%;
+  background: #555;
+}
+
+.lampada.ligada {
+  background: yellow;
+  box-shadow: 
+    0 0 20px yellow,
+    0 0 40px yellow,
+    0 0 60px yellow;
+}
+
